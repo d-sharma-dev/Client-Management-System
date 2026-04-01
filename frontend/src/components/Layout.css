@@ -1,0 +1,117 @@
+.app-shell { display: flex; height: 100vh; overflow: hidden; }
+
+/* Sidebar */
+.sidebar {
+  width: var(--sidebar-w); min-width: var(--sidebar-w);
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  height: 100vh; overflow: hidden;
+}
+
+.sidebar-top {
+  padding: 20px 16px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-icon {
+  width: 70px; height: 70px;
+  /* background: var(--gold-dim);
+  border: 1px solid rgba(232,200,64,0.2);
+  border-radius: 9px; */
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1; }
+.brand-name { font-family: var(--font-display); font-style: italic; font-weight: 1000; font-size: 25px; color: var(--text-primary); letter-spacing: 0.01em; }
+.brand-sub  { font-size: 12px; color: var(--gold); margin-top: 0px; }
+
+/* Nav */
+.sidebar-nav {
+  flex: 1; padding: 12px 10px;
+  overflow-y: auto; scrollbar-width: none;
+}
+.sidebar-nav::-webkit-scrollbar { display: none; }
+
+.nav-section-label {
+  font-size: 10px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-muted); padding: 8px 8px 4px;
+}
+
+.nav-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 10px; border-radius: var(--radius-sm);
+  color: var(--text-sec); font-family: var(--font-display) ;font-size: 15px; font-weight: 700;
+  transition: background 0.15s, color 0.15s;
+  margin-bottom: 2px;
+}
+.nav-item:hover { background: var(--card-bg); color: var(--text-primary); }
+.nav-item.active {
+  background: var(--gold-dim); color: var(--gold);
+  border: 1px solid rgba(232,200,64,0.15);
+}
+.nav-icon {
+  width: 16px; height: 16px; flex-shrink: 0; color: inherit;
+  display: flex; align-items: center; justify-content: center;
+}
+.nav-icon svg { width: 16px; height: 16px; }
+
+/* Footer */
+.sidebar-footer { padding: 12px 10px; border-top: 1px solid var(--border); }
+
+.user-card {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px; border-radius: var(--radius-sm);
+  background: var(--card-bg); border: 1px solid var(--border);
+}
+.user-avatar {
+  width: 32px; height: 32px;
+  background: var(--gold-dim);
+  border: 1px solid rgba(232,200,64,0.25);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-style: italic;
+  font-size: 12px; color: var(--gold); flex-shrink: 0;
+}
+.user-info { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.user-name { font-size: 12px; font-weight: 500; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.user-role { font-size: 10px; color: var(--text-muted); margin-top: 1px; }
+
+.logout-btn {
+  background: none; border: none;
+  color: var(--text-muted); padding: 4px;
+  border-radius: 4px; display: flex; align-items: center;
+  transition: color 0.15s;
+}
+.logout-btn:hover { color: var(--red); opacity: 1; }
+
+/* Main */
+.main-content { flex: 1; display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+
+.topbar {
+  height: 100px; min-height: var(--topbar-h);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 15px; border-bottom: 1px solid var(--border);
+  background: var(--bg); flex-shrink: 0;
+}
+.topbar-left { display: flex; flex-direction: column; gap: 1px; }
+.page-greeting { font-size: 11px; color: var(--text-muted); }
+.page-title {
+  font-family: var(--font-display); font-style: italic; font-size: 40px;
+  font-weight: 400; color: var(--text-primary); line-height: 1; margin-top: 5px;
+}
+.page-title em { font-style: normal; color: var(--gold); font-size: 20px; }
+
+.topbar-right { display: flex; align-items: center; gap: 14px; }
+.role-badge {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 500; color: var(--green);
+  background: var(--green-dim); border: 1px solid var(--green);
+  border-radius: 20px; padding: 4px 12px;
+}
+.badge-dot { width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
+.topbar-date { font-size: 12px; color: var(--text-muted); }
+
+.page-body { padding: 24px 28px 32px; }

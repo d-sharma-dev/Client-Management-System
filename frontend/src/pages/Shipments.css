@@ -1,0 +1,9 @@
+.method-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.method-sea { background: #001a2a; color: #5BC0DE; }
+.method-air { background: #1a0a2a; color: #C792EA; }

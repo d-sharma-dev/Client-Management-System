@@ -1,0 +1,190 @@
+.invoice-loading {
+  display: flex; align-items: center; justify-content: center;
+  height: 100vh; color: #888; font-size: 14px;
+}
+
+.invoice-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: 'Inter', sans-serif;
+}
+
+.invoice-actions {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 24px;
+  gap: 12px;
+}
+
+/* Invoice card */
+.invoice {
+  background: #fff;
+  color: #111;
+  border-radius: 8px;
+  padding: 48px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.inv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.inv-brand {
+  display: flex; gap: 16px; align-items: flex-start;
+}
+
+.inv-logo {
+  font-size: 40px;
+  color: #E8C840;
+  line-height: 1;
+}
+
+.inv-brand h1 {
+  font-size: 22px; font-weight: 800;
+  color: #111; margin-bottom: 4px;
+}
+
+.inv-brand p {
+  font-size: 12px; color: #666; line-height: 1.8;
+}
+
+.inv-meta h2 {
+  font-size: 28px; font-weight: 800;
+  color: #E8C840; text-align: right;
+  margin-bottom: 12px; letter-spacing: 2px;
+}
+
+.inv-meta-table { font-size: 12px; }
+.inv-meta-table td { padding: 3px 8px; color: #555; }
+.inv-meta-table td:first-child { color: #999; text-align: right; }
+.inv-meta-table td:last-child { color: #111; }
+
+/* Divider */
+.inv-divider {
+  height: 1px; background: #e5e5e5;
+  margin: 24px 0;
+}
+
+/* Parties */
+.inv-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.inv-party-label {
+  font-size: 10px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 1px;
+  color: #999; margin-bottom: 8px;
+}
+
+.inv-party-name {
+  font-size: 15px; font-weight: 700; color: #111; margin-bottom: 4px;
+}
+
+.inv-party-addr {
+  font-size: 12px; color: #666; line-height: 1.7;
+}
+
+.inv-status-badge {
+  display: inline-block;
+  padding: 4px 14px; border-radius: 20px;
+  font-size: 13px; font-weight: 600;
+}
+.status-pending    { background: #fff8e1; color: #f39c12; }
+.status-processing { background: #e3f2fd; color: #1976d2; }
+.status-shipped    { background: #f3e5f5; color: #7b1fa2; }
+.status-delivered  { background: #e8f5e9; color: #2e7d32; }
+.status-cancelled  { background: #ffebee; color: #c62828; }
+
+/* Items table */
+.inv-items {
+  width: 100%; border-collapse: collapse; font-size: 13px;
+}
+
+.inv-items th {
+  background: #f8f8f8; padding: 10px 14px;
+  text-align: left; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.5px;
+  color: #888; font-weight: 600;
+}
+
+.inv-items th:last-child,
+.inv-items td:last-child { text-align: right; }
+
+.inv-items th:nth-child(3),
+.inv-items td:nth-child(3),
+.inv-items th:nth-child(4),
+.inv-items td:nth-child(4) { text-align: right; }
+
+.inv-items td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+.inv-items tr:last-child td { border-bottom: none; }
+
+/* Totals */
+.inv-totals {
+  display: flex; justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.inv-totals-inner { width: 280px; }
+
+.inv-total-row {
+  display: flex; justify-content: space-between;
+  padding: 6px 0; font-size: 13px; color: #555;
+}
+
+.inv-paid { color: #2e7d32; }
+
+.inv-grand {
+  font-size: 16px; font-weight: 700; color: #111;
+  padding-top: 12px;
+}
+
+/* Notes */
+.inv-notes {
+  margin-top: 24px;
+  background: #f8f8f8;
+  border-left: 3px solid #E8C840;
+  padding: 12px 16px;
+  font-size: 12px; color: #555;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Footer */
+.inv-footer {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-top: 48px;
+}
+
+.inv-footer-bank {
+  font-size: 12px; color: #666; line-height: 1.8;
+}
+
+.inv-footer-bank strong {
+  display: block; color: #111; margin-bottom: 4px;
+}
+
+.inv-footer-sign { text-align: center; }
+.inv-sign-line {
+  width: 180px; height: 1px;
+  background: #333; margin-bottom: 8px;
+}
+
+.inv-footer-sign p { font-size: 12px; color: #555; }
+
+/* Print styles */
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+  .invoice-page { padding: 0; margin: 0; max-width: 100%; }
+  .invoice { box-shadow: none; border-radius: 0; padding: 32px; }
+}

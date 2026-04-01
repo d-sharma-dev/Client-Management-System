@@ -1,0 +1,95 @@
+.dashboard { max-width: 1280px; animation: fadeUp 0.35s ease both; }
+
+/* KPI */
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(4,1fr);
+  gap: 14px; margin-bottom: 18px;
+}
+.kpi-card {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: var(--radius-card); padding: 20px;
+  display: flex; flex-direction: column;
+  animation: fadeUp 0.35s ease both; transition: border-color 0.2s;
+}
+.kpi-card:nth-child(2){animation-delay:.05s}
+.kpi-card:nth-child(3){animation-delay:.10s}
+.kpi-card:nth-child(4){animation-delay:.15s}
+.kpi-card:hover { border-color: var(--border-light); }
+.kpi-card.primary {
+  background: linear-gradient(135deg,#1E1C0E 0%,#1A1A1A 60%);
+  border-color: rgba(232,200,64,0.15);
+}
+
+.kpi-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.kpi-label { font-size: 11px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--text-muted); }
+.kpi-icon-wrap {
+  width: 30px; height: 30px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+}
+.kpi-icon-wrap.gold   { background: var(--gold-dim);   border: 1px solid rgba(232,200,64,0.2); }
+.kpi-icon-wrap.orange { background: var(--orange-dim); border: 1px solid rgba(232,69,10,0.2); }
+.kpi-icon-wrap.teal   { background: var(--teal-dim);   border: 1px solid rgba(59,191,163,0.2); }
+.kpi-icon-wrap.green  { background: var(--green-dim);  border: 1px solid rgba(90,220,122,0.2); }
+
+.kpi-value {
+  font-family: var(--font-display); font-size: 30px;
+  color: var(--text-primary); letter-spacing: -0.02em;
+  line-height: 1; margin-bottom: 5px;
+}
+.kpi-sub { font-size: 11px; color: var(--text-muted); margin-bottom: 14px; }
+
+.kpi-bar { height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; }
+.kpi-bar-fill { height: 100%; border-radius: 2px; transition: width 0.8s ease; }
+.kpi-bar-fill.gold   { background: var(--gold); }
+.kpi-bar-fill.orange { background: var(--orange); }
+.kpi-bar-fill.teal   { background: var(--teal); }
+.kpi-bar-fill.green  { background: var(--green); }
+
+/* Mid grid */
+.mid-grid {
+  display: grid; grid-template-columns: 1fr 320px;
+  gap: 14px; margin-bottom: 18px;
+}
+.chart-card, .status-card {
+  padding: 22px;
+  animation: fadeUp 0.35s ease 0.2s both;
+}
+.status-card { animation-delay: 0.25s; }
+
+.card-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 20px; }
+.card-title  { font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 2px; }
+.card-sub    { font-size: 12px; color: var(--text-muted); }
+.card-action { font-size: 12px; color: var(--gold); transition: opacity 0.15s; }
+.card-action:hover { opacity: 0.7; }
+
+/* Country chart */
+.chart-body { display: flex; flex-direction: column; gap: 12px; }
+.country-row { display: grid; grid-template-columns: 100px 1fr 28px; align-items: center; gap: 12px; }
+.country-name { font-size: 12px; color: var(--text-sec); text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.country-track { height: 7px; background: var(--border); border-radius: 4px; overflow: hidden; }
+.country-fill  { height: 100%; border-radius: 4px; transition: width 0.8s ease; }
+.country-count { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+
+/* Bottom grid */
+.bottom-grid {
+  display: grid; grid-template-columns: 1fr 320px; gap: 14px;
+}
+.table-card, .products-card {
+  padding: 22px;
+  animation: fadeUp 0.35s ease 0.3s both;
+}
+.products-card { animation-delay: 0.35s; }
+.table-wrap { overflow-x: auto; }
+
+/* Product stock */
+.product-list { display: flex; flex-direction: column; gap: 10px; }
+.product-row  { display: flex; flex-direction: column; gap: 5px; }
+.product-row-top { display: flex; align-items: center; justify-content: space-between; }
+.product-sku   { font-size: 10px; color: var(--text-muted); letter-spacing: 0.05em; }
+.product-pname { font-size: 13px; color: var(--text-sec); }
+.product-stock { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+.stock-track { height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
+.stock-fill  { height: 100%; border-radius: 2px; transition: width 0.6s ease; }
+.stock-ok    { background: var(--teal); }
+.stock-low   { background: var(--orange); }
+.stock-high  { background: var(--green); }
